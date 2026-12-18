@@ -1,0 +1,49 @@
+fiche 6849 | 0 | HTTP Error 404: Not Found | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6849
+fiche 6848 | 0 | HTTP Error 404: Not Found | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6848
+fiche 36468 | 0 | HTTP Error 404: Not Found | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=36468
+fiche 6962 | 0 | HTTP Error 404: Not Found | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6962
+fiche 7002 | 0 | HTTP Error 404: Not Found | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=7002
+fiche 7022 | 200 | Fiche formation - Université Polytechnique Hauts-de-France (Valenciennes - 59) Licence - Droit - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=7022
+fiche 26419 | 200 | Fiche formation - Université Polytechnique Hauts-de-France (Valenciennes - 59) Licence - Lettres - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=26419
+fiche 12795 | 200 | Fiche formation - Université Polytechnique Hauts-de-France (Valenciennes - 59) Licence - Portail STAPS - Sciences et Techniques des Activités Physiques et Sportives - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=12795
+fiche 23144 | 0 | HTTP Error 404: Not Found | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=23144
+fiche 7192 | 0 | HTTP Error 404: Not Found | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=7192
+fiche 6963 | 0 | HTTP Error 503: Service Unavailable | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6963
+fiche 6847 | 200 | Fiche formation - Lycée Henri Wallon (Valenciennes - 59) BTS - Services - Services informatiques aux organisations - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6847
+fiche 6958 | 200 | Fiche formation - I.U.T. de Valenciennes (Aulnoy-lez-Valenciennes - 59) BUT - Génie mécanique et productique - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6958
+fiche 6956 | 200 | Fiche formation - I.U.T. de Valenciennes (Aulnoy-lez-Valenciennes - 59) BUT - Génie électrique et informatique industrielle - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6956
+fiche 7199 | 200 | Fiche formation - I.U.T. de Valenciennes - Site de Cambrai (59) BUT - Techniques de commercialisation - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=7199
+fiche 6931 | 200 | Fiche formation - Lycée Dampierre (Valenciennes - 59) BTS - Services - Comptabilité et gestion - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6931
+fiche 6932 | 200 | Fiche formation - Lycée Dampierre (Valenciennes - 59) BTS - Services - Services informatiques aux organisations - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6932
+fiche 6854 | 200 | Fiche formation - Lycée Du Hainaut (Valenciennes - 59) BTS - Production - Electrotechnique - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6854
+fiche 6841 | 0 | HTTP Error 404: Not Found | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6841
+fiche 35363 | 200 | Fiche formation - Université Polytechnique Hauts-de-France (Valenciennes - 59) Licence - Arts - Parcours Arts numériques - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=35363
+fiche 32112 | 200 | Fiche formation - Lycée Henri Wallon (Valenciennes - 59) CPGE - MP2I - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=32112
+fiche 7031 | 200 | Fiche formation - Université Polytechnique Hauts-de-France (Valenciennes - 59) Licence - Langues, littératures et civilisations étrangères et régionales - Parcours Anglais : Langue, Littérature et Civilisation Étrangère - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=7031
+fiche 7033 | 0 | HTTP Error 404: Not Found | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=7033
+fiche 39152 | 200 | Fiche formation - Université Polytechnique Hauts-de-France (Valenciennes - 59) Licence professionnelle - Intervention sociale : Insertion et réinsertion sociale et professionnelle - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=39152
+fiche 6892 | 200 | Fiche formation - Institut universitaire de technologie de Lille - Université de Lille (Villeneuve-d'Ascq - 59) BUT - Génie biologique parcours biologie médicale et biotechnologie - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6892
+fiche 6891 | 200 | Fiche formation - Institut universitaire de technologie de Lille - Université de Lille (Villeneuve-d'Ascq - 59) BUT - Génie biologique parcours sciences de l'aliment et biotechnologie - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6891
+fiche 13171 | 200 | Fiche formation - Lycée Du Hainaut (Valenciennes - 59) BTS - Production - Conception et réalisation en chaudronnerie industrielle - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=13171
+fiche 6928 | 200 | Fiche formation - Lycée La Sagesse (Valenciennes - 59) BTS - Services - Gestion de la PME - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6928
+fiche 16514 | 0 | HTTP Error 404: Not Found | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=16514
+fiche 25749 | 200 | Fiche formation - LAHO GRAND HAINAUT AULNOY-LEZ-VALENCIENNES (59) BTS - Production - Electrotechnique - en apprentissage - Parcoursup | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=25749
+ressource | 200 | Se connecter à Avenirs | https://app.avenirs.onisep.fr
+ressource | 200 | Rechercher une formation - Parcoursup | https://dossier.parcoursup.fr/Candidat/carte
+ressource | 200 | Formations - Université Polytechnique - Hauts-de-France | https://formations.uphf.fr/
+ressource | 200 | MonProjetSup, c'est quoi ? - Onisep TV | https://oniseptv.onisep.fr/video/mon-projet-sup-c-est-quoi-version-eleves
+ressource | 200 | Jeu de données - Cartographie des formations Parcoursup | data.gouv.fr | https://www.data.gouv.fr/datasets/cartographie-des-formations-parcoursup
+ressource | 0 | HTTP Error 503: Service Unavailable | https://www.etudiant.gouv.fr/
+ressource | 200 | Accueil — MesServices.etudiant.gouv.fr | https://www.messervices.etudiant.gouv.fr/
+ressource | 200 | Quelles études supérieures après le bac ? BTS, BUT, licences, prépas, écoles | https://www.onisep.fr/formation/apres-le-bac-les-etudes-superieures/les-principales-filieres-d-etudes-superieures
+ressource | 200 | Quelles études après le bac ? Formations et filières | https://www.onisep.fr/formation/apres-le-bac-les-etudes-superieures/quelles-etudes-apres-le-bac
+ressource | 200 | Tchat Parcoursup 2027 : comment rechercher une formation ? | https://www.onisep.fr/orientation/l-enseignement-superieur/parcoursup-2027/tchat-parcoursup-comment-rechercher-des-formations
+ressource | 200 | Calendrier | Parcoursup | https://www.parcoursup.gouv.fr/calendrier
+ressource | 200 | Comment créer son compte Parcoursup et son dossier candidat pour la session 2027 | Parcoursup | https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/comment-creer-son-compte-parcoursup-et-son-dossier-candidat-pour-la-4294
+ressource | 200 | Nos conseils pour formuler vos vœux | Parcoursup | https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/nos-conseils-pour-formuler-vos-voeux-1628
+ressource | 200 | Choisir une formation post-bac : les bons réflexes | Parcoursup | https://www.parcoursup.gouv.fr/decouvrir-parcoursup/choisir-une-formation-post-bac-les-bons-reflexes-3532
+ressource | 200 | Parcoursup, c'est quoi ? | Parcoursup | https://www.parcoursup.gouv.fr/decouvrir-parcoursup/parcoursup-c-est-quoi-1061
+ressource | 200 | Formations sur Parcoursup | Parcoursup | https://www.parcoursup.gouv.fr/faq/thematiques/formations-disponibles/formations-sur-parcoursup
+ressource | 200 | Informations et chiffres clés sur les débouchés et l'insertion professionnelle | Parcoursup | https://www.parcoursup.gouv.fr/faq/thematiques/formations-disponibles/informations-et-chiffres-cles-sur-les-debouches-et-l-insertion-professionnelle
+ressource | 200 | Lycée Watteau Valenciennes – Site officiel du Lycée Watteau de Valenciennes | https://www.watteau-valenciennes.fr/
+ressource | 200 | Le Lycée – Lycée Watteau Valenciennes | https://www.watteau-valenciennes.fr/le-lycee/
