@@ -16,3 +16,42 @@
 @media(min-width:721px) and (max-width:900px){.hero{grid-template-columns:1fr 1fr}.hero-copy{padding:36px 20px 32px}.hero h1{font-size:clamp(2.4rem,4.7vw,3.8rem)}.hero .tag{font-size:.68rem}.hero-lead{font-size:1rem}.hero-actions{gap:9px}.hero-actions .button{padding:11px 12px}.section-head{flex-wrap:wrap}}
 @media(max-width:720px){.top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:7px;padding:8px 12px}.top .brand{gap:8px;white-space:normal}.top .brandmark{width:30px;height:30px;font-size:20px}.top .brand strong{font-size:.83rem;letter-spacing:0}.top .brand small{font-size:.54rem;letter-spacing:.07em}.top .official{margin:0;font-size:.69rem;padding:7px 8px;white-space:nowrap}.top nav{grid-column:1/-1;min-width:0;justify-content:center;flex-wrap:wrap;gap:3px 13px;overflow:visible;padding:2px 0}.top nav a{padding:3px 0;font-size:.82rem}.catalogue-banner img{display:none}.catalogue-banner>div{padding:20px 16px}.catalogue-banner h2{font-size:2rem}.catalogue-banner p{font-size:.95rem}.catalogue-section{scroll-margin-top:100px}.catalogue-filters label{font-size:.94rem}.catalogue-panel .notice{font-size:.87rem}.hero-copy{padding:25px 20px 22px}.hero-lead{margin:18px 0}.hero .eyebrow{margin-top:19px}}
 @media(max-width:360px){.top{grid-template-columns:1fr}.top .official{display:none}.brand small{font-size:.55rem!important}}
+
+/* Titres BD : Jokerman en graisse normale si installé, Ribeye libre sinon.
+   Police de secours hébergée avec le site (pas de requête à un service tiers). */
+@font-face {
+  font-family: "Watteau Ribeye";
+  src: url("assets/fonts/ribeye-regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@media screen {
+  main h1, main h2 {
+    font-family: "Jokerman Fine", "Jokerman", "Jokerman Regular", "Watteau Ribeye", Georgia, serif;
+    font-weight: 400;
+    font-synthesis: none;
+    letter-spacing: 0;
+    line-height: 1.12;
+    text-transform: none;
+    overflow-wrap: break-word;
+  }
+  main h2 { font-size: clamp(2rem,4.1vw,3.8rem); }
+  .hero h1 {
+    font-size: clamp(2.6rem,4.4vw,5.25rem);
+    line-height: 1.10;
+    letter-spacing: -.025em;
+    text-transform: none;
+  }
+  .hero h1 em { text-shadow: 1px 1px var(--ink); }
+  .section-head > div:first-child, .catalogue-banner > div, .hero-copy { min-width: 0; }
+  .catalogue-banner h2 { font-size: clamp(1.9rem,3.6vw,3.4rem); }
+}
+@media screen and (min-width:721px) and (max-width:1050px) {
+  .hero h1 { font-size: clamp(2.35rem,4.45vw,3.8rem); }
+}
+@media screen and (max-width:720px) {
+  .hero h1 { font-size: clamp(2.45rem,9.3vw,4.4rem); }
+  main h2 { font-size: clamp(1.85rem,6.2vw,2.6rem); }
+  .catalogue-banner h2 { font-size: clamp(1.8rem,5.8vw,2.35rem); }
+}
