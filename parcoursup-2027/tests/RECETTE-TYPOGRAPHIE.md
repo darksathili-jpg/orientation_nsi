@@ -8,3 +8,7 @@ Contrôles :
 - 20/20 assertions fonctionnelles existantes.
 - Chromium, police de secours chargée : 9 titres en graisse 400 ; aucun débordement à 1348 px, ni dans les fenêtres de 360, 390 et 768 px (largeurs utiles 345, 375 et 753 px). Rendu visuel vérifié.
 - Jokerman n'étant pas installé dans l'environnement de recette, son rendu natif n'a pas été vérifié sur Windows ou Office.
+
+## Correctif de détection locale
+
+La pile CSS donne désormais la priorité à une déclaration @font-face avec les quatre noms locaux possibles de Jokerman. L'URL CSS a été versionnée pour écarter un cache ancien. La page diagnostic-police.html vérifie directement les quatre noms via FontFace.load(), sans requête ni stockage de données personnels. Recette : cas police non disponible et relance vérifiés dans Chromium ; cas Jokerman disponible à confirmer sur le poste Windows de l'enseignant. Les 20 tests fonctionnels réussissent toujours.

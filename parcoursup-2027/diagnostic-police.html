@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Diagnostic local — Watteau Horizon</title>
+<link rel="stylesheet" href="style.css?v=20261218-jokerman2">
+<style>
+body{padding:clamp(16px,5vw,70px)}main{max-width:980px;margin:auto}.diag{margin:24px 0;padding:20px;border:2px solid var(--ink);box-shadow:4px 4px var(--ink);background:white}.sample{font-size:clamp(32px,6vw,62px);line-height:1.2;font-weight:400;font-synthesis:none;overflow-wrap:anywhere;margin:12px 0}.sample-site{font-family:"Watteau Jokerman Local","Jokerman Fine","Jokerman","Jokerman Regular","Watteau Ribeye",Georgia,serif}.sample-fallback{font-family:"Watteau Ribeye",Georgia,serif}#result{padding:14px;background:#fff2c9;font-weight:700}#matches{margin:12px 0;padding-left:22px}
+</style></head>
+<body><main><a href="./" class="button small">Retour au site</a>
+<p class="eyebrow" style="margin-top:24px">Vérification technique · aucun envoi de données</p>
+<h1>Diagnostic de la police Jokerman</h1>
+<p>Ce test vérifie si le navigateur de cet ordinateur peut charger réellement la police locale. Un nom affiché dans Word ne suffit pas toujours.</p>
+<section class="diag"><h2>Résultat</h2><p id="result" role="status" aria-live="polite">Recherche de la police installée…</p><ul id="matches"></ul>
+<noscript>Active JavaScript pour effectuer le test local.</noscript>
+<p id="advice"></p><button class="button primary" id="rerun" type="button">Relancer le diagnostic</button></section>
+<section class="diag"><h2>Comparer les deux rendus</h2><p><strong>Police utilisée par le site</strong></p><p class="sample sample-site">Ton avenir. Ta mission.</p>
+<p><strong>Police de secours Ribeye (toujours)</strong></p><p class="sample sample-fallback">Ton avenir. Ta mission.</p>
+<p>Si les deux rendus sont identiques et que Jokerman n'est pas détectée, le site utilise Ribeye. Si Jokerman est réellement accessible au navigateur, le premier rendu devrait différer.</p></section>
+<p>Le diagnostic se déroule dans ce navigateur uniquement : aucune liste de polices n'est transmise, aucune donnée n'est stockée.</p>
+</main><script>
+const names=["Jokerman Fine","Jokerman Regular","Jokerman-Regular","Jokerman"];
+const result=document.querySelector('#result'), list=document.querySelector('#matches'),advice=document.querySelector('#advice'),button=document.querySelector('#rerun');
+async function run(){
+ button.disabled=true;list.replaceChildren();result.textContent="Recherche de la police installée…";advice.textContent="";
+ if(!window.FontFace){result.textContent="Ce navigateur ne permet pas ce diagnostic.";button.disabled=false;return;}
+ const checks=await Promise.all(names.map(async(name,i)=>{
+  try{const face=new FontFace("Diagnostic Jokerman "+i,'local("'+name+'")',{weight:"400"});await face.load();return {name,ok:face.status==="loaded"};}catch{return {name,ok:false};}
+ }));
+ for(const x of checks){const li=document.createElement("li");li.textContent=x.name+" : "+(x.ok?"accessible":"non accessible");list.append(li);}
+ const detected=checks.some(x=>x.ok);
+ result.textContent=detected?"Jokerman est accessible à ce navigateur.":"Jokerman n’est pas accessible à ce navigateur.";
+ result.style.background=detected?"#d6f1dd":"#fff2c9";
+ advice.textContent=detected?"Reviens sur le site et effectue Ctrl + F5. Si le rendu demeure différent, compare les deux exemples ci-dessous.":"Sous Windows, ouvre Paramètres → Personnalisation → Polices, recherche Jokerman et redémarre le navigateur si la police vient d’être installée. Une police disponible uniquement dans Office peut ne pas être accessible au navigateur.";
+ button.disabled=false;
+}
+button.addEventListener("click",run);run();
+</script></body></html>

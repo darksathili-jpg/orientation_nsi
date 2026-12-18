@@ -19,6 +19,14 @@
 
 /* Titres BD : Jokerman en graisse normale si installé, Ribeye libre sinon.
    Police de secours hébergée avec le site (pas de requête à un service tiers). */
+/* Recherche locale explicite par nom de police et par nom PostScript. */
+@font-face {
+  font-family: "Watteau Jokerman Local";
+  src: local("Jokerman Fine"), local("Jokerman Regular"), local("Jokerman-Regular"), local("Jokerman");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
 @font-face {
   font-family: "Watteau Ribeye";
   src: url("assets/fonts/ribeye-regular.ttf") format("truetype");
@@ -28,7 +36,7 @@
 }
 @media screen {
   main h1, main h2 {
-    font-family: "Jokerman Fine", "Jokerman", "Jokerman Regular", "Watteau Ribeye", Georgia, serif;
+    font-family: "Watteau Jokerman Local", "Jokerman Fine", "Jokerman", "Jokerman Regular", "Watteau Ribeye", Georgia, serif;
     font-weight: 400;
     font-synthesis: none;
     letter-spacing: 0;
